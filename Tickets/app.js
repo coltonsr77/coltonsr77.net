@@ -1,9 +1,9 @@
-/* app.js - shared client-side logic for some ticket system.
+/* app.js - Shared client-side logic for some ticket system.
 */
 (function(){
-  // exported helpers (attach to window)
+  // Exported helpers (attach to window)
   function uid() {
-    // short unique id: timestamp + random
+    // Short unique id: timestamp + random
     return Date.now().toString(36) + '-' + Math.random().toString(36).slice(2,8);
   }
 
@@ -71,7 +71,7 @@
     writeStorage([]);
   }
 
-  // attach to window so pages can call
+  // Attach to window so pages can call.
   window.getTickets = getTickets;
   window.saveTicket = saveTicket;
   window.getTicketById = getTicketById;
@@ -79,4 +79,3 @@
   window.deleteTicket = deleteTicket;
   window.clearTickets = clearTickets;
 })();
-
