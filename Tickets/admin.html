@@ -29,7 +29,7 @@
 
   <script src="app.js"></script>
   <script>
-    const ADMIN_PASSWORD = "secret123!"; // 🔒 change this to whatever you want
+    const ADMIN_PASSWORD = "secret123!"; // TODO: Hide this from hackers.
 
     const loginCard = document.getElementById('loginCard');
     const adminSection = document.getElementById('adminSection');
@@ -50,7 +50,7 @@
       }
     }
 
-    // if already logged in previously
+    // If already logged in previously.
     if (localStorage.getItem('admin_logged_in') === '1') {
       showAdminPanel();
     }
